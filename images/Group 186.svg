@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 44 44">
+  <g id="Group_186" data-name="Group 186" transform="translate(0 -0.226)">
+    <circle id="Ellipse_9" data-name="Ellipse 9" cx="22" cy="22" r="22" transform="translate(0 0.226)"/>
+    <g id="arrow-right-short" transform="translate(32.921 31.475) rotate(180)">
+      <path id="Path_179" data-name="Path 179" d="M.393.393a1.337,1.337,0,0,1,1.893,0L10.3,8.412a1.337,1.337,0,0,1,0,1.893L2.285,18.323A1.338,1.338,0,1,1,.393,16.431L7.467,9.357.393,2.284a1.337,1.337,0,0,1,0-1.893Z" transform="translate(10.69 0)" fill="#fff"/>
+      <path id="Path_180" data-name="Path 180" d="M0,1.337A1.337,1.337,0,0,1,1.337,0H18.711a1.337,1.337,0,1,1,0,2.673H1.337A1.337,1.337,0,0,1,0,1.337Z" transform="translate(0 8.021)" fill="#fff"/>
+    </g>
+  </g>
+</svg>
